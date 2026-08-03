@@ -1,0 +1,11 @@
+# pandas
+numpy
+pandas-ta-classic
+# pandas-ta
+MetaTrader5
+python-dotenv
+backtrader
+# vectorbt
+matplotlib
+plotly
+# jupyter
